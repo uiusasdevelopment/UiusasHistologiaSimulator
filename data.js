@@ -579,5 +579,226 @@ window.BANCO_RESPIRATORIO = [
     }
 ];
 
+window.BANCO_GENESE = [
+    {
+        "id": "genese1",
+        "titulo": "Ovário - Folículo Primário Unilaminar",
+        "imagem": "imagem_g1.png",
+        "perguntas": [
+            {
+                "pergunta": "O que estamos observando em destaque na imagem e qual o órgão?",
+                "resposta": "Folículo primário unilaminar, no Ovário."
+            },
+            {
+                "pergunta": "Qual tipo celular circunda o ovócito no folículo primário e o que elas secretam?",
+                "resposta": "Células foliculares cúbicas (cuboides) em camada única, que secretam a zona pelúcida. (Diferente do folículo primordial, que possui células pavimentosas)."
+            },
+            {
+                "pergunta": "Em qual fase da ovogênese/meiose se encontra o ovócito dentro desse folículo?",
+                "resposta": "Ovócito primário (2n), estacionado na Prófase I (diplóteno) da meiose."
+            },
+            {
+                "pergunta": "Qual a origem embrionária das células foliculares e das células gaméticas, respectivamente?",
+                "resposta": "As células foliculares surgem do mesoderma, enquanto as células gaméticas surgem das células germinativas primordiais."
+            },
+            {
+                "pergunta": "Quais são as 3 fases do ciclo ovariano e em qual semana a morfogênese do ovário é estabelecida?",
+                "resposta": "Fases folicular, ovulatória e luteínica. A morfogênese do ovário é estabelecida na 11ª semana."
+            }
+        ]
+    },
+    {
+        "id": "genese2",
+        "titulo": "Ovário - Folículo Primário Multilaminar (Pré-Antral)",
+        "imagem": "imagem_g2.png",
+        "perguntas": [
+            {
+                "pergunta": "O que estamos observando no destaque maior e no destaque menor (quadradinho)?",
+                "resposta": "Destaque maior: Folículo primário multilaminar (ou pré-antral). Destaque menor: Célula folicular (da granulosa) em anáfase (mitose)."
+            },
+            {
+                "pergunta": "Qual hormônio estimula o crescimento folicular e a proliferação das células da granulosa nesta fase?",
+                "resposta": "FSH (Hormônio Folículo-Estimulante), secretado pela adeno-hipófise."
+            },
+            {
+                "pergunta": "Qual é o papel do estrógeno no período fetal e o que é uma ovogônia?",
+                "resposta": "No período fetal, o estrógeno atua na diferenciação das gônadas. A ovogônia é uma célula indiferenciada e multipotente (já não existe mais após o nascimento)."
+            },
+            {
+                "pergunta": "Por qual mecanismo se usa anticoncepcional para tratar a Síndrome dos Ovários Policísticos (SOP)?",
+                "resposta": "Por feedback negativo: aumenta-se a quantidade de estrógeno na corrente sanguínea, o que inibe/atrofia as células gonadotróficas da hipófise."
+            }
+        ]
+    },
+    {
+        "id": "genese3",
+        "titulo": "Ovário - Folículo Secundário (Antral)",
+        "imagem": "imagem_g3.png",
+        "perguntas": [
+            {
+                "pergunta": "O que estamos observando na imagem?",
+                "resposta": "Folículo secundário ou antral (no ovário), caracterizado pela presença da cavidade preenchida por líquido chamada Antro Folicular."
+            },
+            {
+                "pergunta": "Quais são as principais estruturas visíveis neste folículo (de fora para dentro)?",
+                "resposta": "Teca externa, Teca interna, Camada Granulosa, Antro Folicular, Cumulus Oophorus, Corona Radiata, Zona Pelúcida e o Ovócito."
+            },
+            {
+                "pergunta": "Quais hormônios atuam na Teca Interna e na Granulosa (teoria das duas células)?",
+                "resposta": "O LH estimula a Teca Interna a produzir andrógenos; o FSH estimula a Granulosa a converter esses andrógenos em estrógeno (via aromatase)."
+            },
+            {
+                "pergunta": "Sob estímulo de qual hormônio o estigma se rompe (ovulação) e por que a secreção vaginal fica mais elástica?",
+                "resposta": "O pico de LH rompe o estigma. O fluido liberado pós-rompimento contém água e ácido hialurônico, tornando a secreção vaginal mais elástica."
+            },
+            {
+                "pergunta": "Em qual fase da meiose o ovócito é ovulado e a partir de que dia aparece β-hCG no plasma se houver fecundação?",
+                "resposta": "É ovulado como Ovócito secundário (n), estacionado na Metáfase II. O β-hCG começa a aparecer no plasma a partir do 6º dia após a fecundação."
+            }
+        ]
+    },
+    {
+        "id": "genese4",
+        "titulo": "Testículo - Células de Leydig",
+        "imagem": "imagem_g4.png",
+        "perguntas": [
+            {
+                "pergunta": "Qual estrutura está destacada no quadradinho vermelho entre os túbulos seminíferos?",
+                "resposta": "Células de Leydig (ou células intersticiais), localizadas no tecido conjuntivo intersticial do testículo."
+            },
+            {
+                "pergunta": "Qual hormônio hipofisário estimula as células de Leydig e qual hormônio elas produzem?",
+                "resposta": "São estimuladas pelo LH (Hormônio Luteinizante) e produzem Testosterona."
+            },
+            {
+                "pergunta": "Qual a importância da testosterona produzida por essas células na espermatogênese?",
+                "resposta": "É essencial para a manutenção da espermatogênese (atuando via células de Sertoli) e para o desenvolvimento das características sexuais secundárias masculinas."
+            }
+        ]
+    },
+    {
+        "id": "genese5",
+        "titulo": "Testículo - Células de Sertoli",
+        "imagem": "imagem_g5.png",
+        "perguntas": [
+            {
+                "pergunta": "Quais células estão destacadas nos quadradinhos na base do epitélio seminífero?",
+                "resposta": "Células de Sertoli (núcleo triangular/oval claro com nucléolo evidente, apoiadas na lâmina basal)."
+            },
+            {
+                "pergunta": "A célula de Sertoli é uma célula gamética?",
+                "resposta": "Não! Ela é uma célula somática de sustentação, nutrição e proteção (forma a barreira hematotesticular)."
+            },
+            {
+                "pergunta": "Qual hormônio estimula as células de Sertoli e quais substâncias/fatores elas produzem em resposta?",
+                "resposta": "O FSH estimula as células de Sertoli a produzirem ABP (Proteína Ligadora de Andrógeno), SGF (Fator de Crescimento de Sertoli) e Inibina."
+            }
+        ]
+    },
+    {
+        "id": "genese6",
+        "titulo": "Testículo - Túbulo Seminífero (Espermatogênese)",
+        "imagem": "imagem_g6.png",
+        "perguntas": [
+            {
+                "pergunta": "O que estamos observando na imagem e qual processo ocorre em seu epitélio?",
+                "resposta": "Túbulos seminíferos no Testículo, onde ocorre a espermatogênese (da periferia em direção à luz)."
+            },
+            {
+                "pergunta": "Qual é a ordem das células da linhagem espermatogênica da lâmina basal até a luz do túbulo?",
+                "resposta": "Espermatogônias (base) → Espermatócitos primários (maiores, núcleo bem visível) → Espermatócitos secundários (raros/rápidos) → Espermátides (próximo à luz) → Espermatozoides (na luz)."
+            },
+            {
+                "pergunta": "Qual a diferença entre espermatogênese e espermiogênese?",
+                "resposta": "Espermatogênese é todo o processo desde a espermatogônia até o espermatozoide. Espermiogênese é apenas a etapa final de diferenciação morfológica da espermátide em espermatozoide (sem divisão celular)."
+            },
+            {
+                "pergunta": "Quais hormônios controlam esse processo no homem?",
+                "resposta": "GnRH (hipotálamo) → FSH (atua nas células de Sertoli produzindo ABP e SGF) e LH (atua nas células de Leydig produzindo Testosterona)."
+            }
+        ]
+    },
+    {
+        "id": "genese7",
+        "titulo": "Embrião - Corte Transversal (Lâmina 3)",
+        "imagem": "imagem_g7.png",
+        "perguntas": [
+            {
+                "pergunta": "O que estamos observando nesta lâmina e qual fase do desenvolvimento embrionário ela representa?",
+                "resposta": "Corte transversal de embrião na fase de Neurulação (3ª/4ª semana), com os três folhetos embrionários já formados."
+            },
+            {
+                "pergunta": "Quais são as estruturas axiais centrais visíveis no corte?",
+                "resposta": "Tubo neural (estrutura tubular dorsal) e Notocorda (estrutura circular logo abaixo/ventral ao tubo neural)."
+            },
+            {
+                "pergunta": "Quais estruturas do mesoderma podem ser identificadas lateralmente ao tubo neural?",
+                "resposta": "Somitos (mesoderma paraxial, logo ao lado do tubo neural), Mesoderma somático, Mesoderma esplâncnico e o Celoma intra-embrionário entre eles."
+            },
+            {
+                "pergunta": "Onde se localizam o Ectoderma e o Endoderma neste corte?",
+                "resposta": "Ectoderma reveste a superfície dorsal/externa; Endoderma reveste a superfície ventral/interna."
+            }
+        ]
+    },
+    {
+        "id": "genese8",
+        "titulo": "Embrião - Neuróporo Caudal",
+        "imagem": "imagem_g8.png",
+        "perguntas": [
+            {
+                "pergunta": "Qual estrutura embrionária está destacada no retângulo?",
+                "resposta": "Neuróporo caudal (abertura posterior do tubo neural em fechamento)."
+            },
+            {
+                "pergunta": "Em qual fase da embriogênese isso ocorre e por volta de qual dia o neuróporo caudal se fecha?",
+                "resposta": "Ocorre na Neurulação (4ª semana). O neuróporo caudal se fecha por volta do 27º–28º dia (cerca de 2 dias após o neuróporo rostral)."
+            },
+            {
+                "pergunta": "Qual malformação congênita está associada à falha no fechamento do neuróporo caudal?",
+                "resposta": "Espinha bífida (defeitos de fechamento do tubo neural na região lombossacral)."
+            }
+        ]
+    },
+    {
+        "id": "genese9",
+        "titulo": "Embrião - Tubo Neural, Notocorda e Somitos (Vista Dorsal)",
+        "imagem": "imagem_g9.png",
+        "perguntas": [
+            {
+                "pergunta": "Quais são as 3 principais estruturas apontadas pelas setas nesta vista dorsal do embrião?",
+                "resposta": "Tubo neural (linha central escura), Notocorda (faixa clara central) e Somitos (blocos pares segmentados laterais ao tubo neural)."
+            },
+            {
+                "pergunta": "Qual folheto embrionário dá origem aos somitos e o que eles formam?",
+                "resposta": "Originam-se do mesoderma paraxial. Formam o esclerótomo (vértebras e costelas), miótomo (músculos esqueléticos) e dermátomo (derme dorsal)."
+            },
+            {
+                "pergunta": "Qual o papel da notocorda durante a neurulação?",
+                "resposta": "Atua como indutor primário do ectoderma sobrejacente para formar a placa neural (e posteriormente o tubo neural), além de originar o núcleo pulposo dos discos intervertebrais."
+            }
+        ]
+    },
+    {
+        "id": "genese10",
+        "titulo": "Embrião - Neuróporo Rostral",
+        "imagem": "imagem_g10.png",
+        "perguntas": [
+            {
+                "pergunta": "Qual estrutura embrionária está destacada no retângulo?",
+                "resposta": "Neuróporo rostral (ou anterior/cranial)."
+            },
+            {
+                "pergunta": "Por volta de qual dia o neuróporo rostral se fecha e qual malformação ocorre se ele não fechar?",
+                "resposta": "Fecha-se por volta do 25º dia de desenvolvimento. A falha no seu fechamento causa Anencefalia."
+            },
+            {
+                "pergunta": "Extra (do Anki): Qual a explicação embriológica para o teratoma ovariano?",
+                "resposta": "Falha de migração/diferenciação celular (como células ectodérmicas/germinativas presentes no ovário), podendo dar origem a tecidos como pelos e dentes."
+            }
+        ]
+    }
+];
+
 // O banco inicial padrão
 window.BANCO_DE_QUESTOES = window.BANCO_DIGESTORIO;

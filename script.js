@@ -86,6 +86,8 @@ function setupSistemaSelector() {
             banco = [...window.BANCO_URINARIO];
         } else if (currentSystem === 'respiratorio') {
             banco = [...window.BANCO_RESPIRATORIO];
+        } else if (currentSystem === 'genese') {
+            banco = [...window.BANCO_GENESE];
         }
         
         // Resetar UI based on active tab
